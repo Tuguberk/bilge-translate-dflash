@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+kalite/venv/
+kalite/cikti/
+kalite/hf/
+speculators/

@@ -1,0 +1,2 @@
+FROM gx10-speculators:gemma3
+RUN /opt/spec/bin/pip install --no-cache-dir wandb
